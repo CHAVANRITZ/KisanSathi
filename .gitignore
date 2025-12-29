@@ -1,0 +1,20 @@
+# Node
+node_modules/
+build/
+
+# Java
+target/
+*.class
+
+# Environment
+.env
+application.properties
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
